@@ -31,7 +31,7 @@ After you have installed all the prerequisites. Download the latest release of t
 The full list of supported resources and common assumptions are described [here](https://github.com/IBM-Cloud/terraform-cost-estimator/blob/main/supportedResources.md)
 
 ### Sample output
-![Estimated cost](/image.png)
+![Estimated cost](https://github.com/IBM-Cloud/terraform-cost-estimator/blob/main/image.png)
 
 ---
 
