@@ -11,7 +11,8 @@ You can use the `tfcost` cli to get cost Estimation of IBM-Cloud resources over 
 ## Install tfcost
 After you have installed all the prerequisites. Download the latest release of the `tfcost` CLI from [here](https://github.com/IBM-Cloud/terraform-cost-estimator/releases) 
 
-## Generate the Terraform plan json file (tfplan.json) from a working Terraform template (with IBM-Cloud resources)
+## Generate the Terraform plan json 
+Generate the Terraform plan jsonfile (tfplan.json) from a working Terraform template (with IBM-Cloud resources)
   1. Run the `terraform plan` command from the current working directory (with the .tf files) to generate the tfplan.binary file.
      ```bash
      terraform plan --out tfplan.binary
