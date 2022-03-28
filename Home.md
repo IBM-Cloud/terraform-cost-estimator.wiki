@@ -5,8 +5,8 @@ You can use the `tfcost` cli to get cost Estimation of IBM-Cloud resources over 
 # How to use tfcost cli utility to get estimated cost of your terraform templates.
 
 ## Prerequisites- 
-[terraform](https://www.terraform.io/downloads) > v0.12 or higher.
-Download and install [terraform-provider-ibm](https://github.com/IBM-Cloud/terraform-provider-ibm). 
+- [terraform](https://www.terraform.io/downloads) > v0.12 or higher.
+- Download and install [terraform-provider-ibm](https://github.com/IBM-Cloud/terraform-provider-ibm). 
 
 ## Install tfcost
 After you have installed all the prerequisites. Download the latest release of the `tfcost` CLI from [here](https://github.com/IBM-Cloud/terraform-cost-estimator/releases) 
