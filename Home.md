@@ -36,7 +36,7 @@ The full list of supported resources and common assumptions are described [here]
 
 ---
 
-#You can also use this project as an sdk to integrate cost estimation with your apis
+# You can also use this project as an sdk to integrate cost estimation with your apis
 ## SDK Usage
 
 ### Installing the SDK
